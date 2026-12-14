@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f1ed;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #754c3c;
+}
+
+.product {
+    background-color: white;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 350px;
+    border-radius: 12px;
+}
+
+button {
+    background-color: #754c3c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4d3026;
+} 
